@@ -1,20 +1,13 @@
-{% load static %}
+{% extends 'task/base.html' %}
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+{% block title %}
+Home - Task Manager
+{% endblock %}
 
-    <title>Task Manager</title>
-
-    <link rel="stylesheet" href="{% static 'task/style.css' %}">
-</head>
-<body>
+{% block content %}
 
     <h1>Welcome to Task Manager!</h1>
 
     <p>Manage your tasks easily and stay organized.</p>
 
-</body>
-</html>
+{% endblock %}
